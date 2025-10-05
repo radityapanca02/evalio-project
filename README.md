@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Evalio Banner](https://via.placeholder.com/800x200/3B82F6/FFFFFF?text=Evalio+-+Sistem+Penilaian+Siswa+Modern)
+![Evalio Banner](https://i.ibb.co.com/zp8972q/icon.png)
 
 **Sistem penilaian kolaboratif yang revolusioner untuk pendidikan modern**  
 *Transparan • Adil • Efisien*
@@ -79,7 +79,7 @@ Siswa:    NIS: 25001    Password: password123
 #### 🛠️ Setup Backend (Laravel)
 ```bash
 # Clone repository
-git clone https://github.com/your-username/evalio.git
+git clone https://github.com/radityapanca02/evalio.git
 cd evalio/backend
 
 # Install dependencies
@@ -93,7 +93,7 @@ php artisan key:generate
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=evalio
+DB_DATABASE=db_evalio
 DB_USERNAME=root
 DB_PASSWORD=
 
