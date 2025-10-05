@@ -334,6 +334,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 <div align="center">
 
 **Evalio** - *Membuat penilaian pendidikan lebih transparan dan efektif*  
-📧 [Contact Us](mailto:support@evalio.com) | 🌐 [Website](https://evalio.com) | 📚 [Documentation](https://docs.evalio.com)
+📧 [Contact Us](mailto:radityapanca02@gmail.com) | 🌐 [Website](https://comingsoon.com) | 📚 [Documentation](https://docs.comingsoon.com)
 
 </div>
